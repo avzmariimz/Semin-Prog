@@ -1,0 +1,15 @@
+class Cuadrado:
+
+    def __init__(self, lado):
+        self.lado = lado
+
+    def calcular(self):
+        perimetro = self.lado * 4
+        area = self.lado * self.lado
+
+        print("Perímetro:", perimetro)
+        print("Área:", area)
+
+
+cuadrado1 = Cuadrado(5)
+cuadrado1.calcular()

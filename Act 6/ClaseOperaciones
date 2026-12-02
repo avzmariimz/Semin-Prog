@@ -1,0 +1,30 @@
+class Operaciones:
+
+    def __init__(self):
+        self.num1 = int(input("Ingrese primer número: "))
+        self.num2 = int(input("Ingrese segundo número: "))
+
+    def suma(self):
+        return self.num1 + self.num2
+
+    def resta(self):
+        return self.num1 - self.num2
+
+    def multiplicacion(self):
+        return self.num1 * self.num2
+
+    def division(self):
+        if self.num2 == 0:
+            return "No se puede dividir entre cero"
+        else:
+            return self.num1 / self.num2
+
+    def imprimir(self):
+        print("Suma:", self.suma())
+        print("Resta:", self.resta())
+        print("Multiplicación:", self.multiplicacion())
+        print("División:", self.division())
+
+
+operacion1 = Operaciones()
+operacion1.imprimir()
